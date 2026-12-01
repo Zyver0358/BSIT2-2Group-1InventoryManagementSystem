@@ -8,7 +8,6 @@ import javax.swing.JOptionPane;
 
 /**
  *
- * @author Rudy Anonuevo
  */
 public class Main {
     public static void main(String[] args) {
