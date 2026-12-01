@@ -9,7 +9,6 @@ import java.util.ArrayList;
 
 /**
  *
- * @author Rudy Anonuevo
  */
 public class DBConnection {
     public static final String ROLE_ADMIN = "Admin";
