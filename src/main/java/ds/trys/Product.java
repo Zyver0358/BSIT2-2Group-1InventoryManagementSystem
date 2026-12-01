@@ -4,10 +4,6 @@
  */
 package ds.trys;
 
-/**
- *
- * @author Rudy Anonuevo
- */
 public class Product {
     private int id;
     private String name;
