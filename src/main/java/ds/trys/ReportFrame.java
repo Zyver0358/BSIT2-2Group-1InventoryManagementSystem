@@ -11,10 +11,6 @@ import ds.trys.InventoryManager.InventoryException;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 
-/**
- *
- * @author Rudy Anonuevo
- */
 public class ReportFrame extends JFrame implements ActionListener {
     private static final String[] LOW_COLUMNS = {"Product ID", "Name", "Quantity", "Supplier ID", "Supplier Name", "Price"};
     private static final String[] RESTOCK_COLUMNS = {"Product ID", "Name", "Quantity", "Order Qty", "Supplier ID", "Supplier Name", "Unit Price", "Est. Cost"};
