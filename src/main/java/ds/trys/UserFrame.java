@@ -13,7 +13,7 @@ import javax.swing.table.DefaultTableModel;
 
 /**
  *
- * @author Rudy Anonuevo
+ * @author Rodnie Lastimoso
  */
 public class UserFrame extends JFrame implements ActionListener {
     private final InventoryManager manager;
